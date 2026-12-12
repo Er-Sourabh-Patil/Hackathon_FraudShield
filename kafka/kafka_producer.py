@@ -62,5 +62,6 @@ def flush_producer():
     producer.flush(30)
 
 
+
 def get_delivery_stats():
     return delivered_count, failed_count
